@@ -5,4 +5,4 @@ Here you can find information about the usage of Swift Events
 ***
 
 ## [EventManager.swift](EventManager.swift)
-## EventListenerAction.swift
+## [EventListenerAction.swift](EventListenerAction.swift)
